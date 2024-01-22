@@ -44,12 +44,13 @@ _Note: `Ctrl` corresponds to `Command ⌘` on macOS systems_
 
 There is also an additional window, called **Inspecteur**, which can be used to
 display the whole conjugation of a verb. This window is primarily intended to
-be used by proofreaders who, by using the **Inspecteur**, can view the entirety
-of the database used by the app and therefore find mistakes (of which I'm sure
-there are plenty) faster than by simply using the app. The **Inspecteur** can
-of course also be used to help out while learning the conjugations.
+be used by proofreaders[^1] who, by using the **Inspecteur**, can view the
+entirety of the database used by the app and therefore find mistakes (of which
+I'm sure there are plenty) faster than by simply using the app. The
+**Inspecteur** can of course also be used to help out while learning the
+conjugations.
 
-_Note to proofreaders: If you were to find any misspelt forms via the
+[^1]: Note to proofreaders: If you were to find any misspelt forms via the
 **Inspecteur** or otherwise, please do not hesitate to open an
 [issue](https://github.com/tifrueh/conjugateur/issues) to let me know. I'll try
-to fix it as soon as possible._
+to fix it as soon as possible. Please also read [Contributing](03-Contributing).

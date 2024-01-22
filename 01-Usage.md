@@ -51,5 +51,5 @@ of course also be used to help out while learning the conjugations.
 
 _Note to proofreaders: If you were to find any misspelt forms via the
 **Inspecteur** or otherwise, please do not hesitate to open an
-[issue](https://github.com/tifrueh/conjugateur/issues) to let me know. I'll try
-to fix it as soon as possible._
+[issue](https://github.com/tifrueh/conjugateur/issues) to let me know. Please
+also read [Contributing](03-Contributing)._

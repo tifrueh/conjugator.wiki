@@ -32,7 +32,7 @@ This panel displays a total of 15 text entries plus the infinitive, tense and pe
 
 _Note: `Ctrl` corresponds to `Command ⌘` on macOS systems_
 
-## Inspector
+## Inspecteur
 
 There is also an additional window, called **Inspecteur**, which can be used to display the whole conjugation of a verb. This window is primarily intended to be used by proofreaders who, by using the **Inspecteur**, can view the entirety of the database used by the app and therefore find mistakes (of which I'm sure there are plenty) faster than by simply using the app. The **Inspecteur** can of course also be used to help out while learning the conjugations.
 

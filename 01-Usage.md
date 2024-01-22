@@ -29,7 +29,7 @@ solutions.
 ## Keyboard shortcuts
 
 | Shortcut                       | Description                   |
-| --------                       | ----------------------------- |
+| ------------------------------ | ----------------------------- |
 | `Ctrl` + `1`                   | Select all verbs              |
 | `Ctrl` + `2`                   | Select all tenses             |
 | `Ctrl` + `0`                   | Unselect all verbs and tenses |

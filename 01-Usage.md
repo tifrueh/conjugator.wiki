@@ -20,21 +20,21 @@ This panel displays a total of 15 text entries plus the infinitive, tense and pe
 
 ## Keyboard shortcuts
 
-`Ctrl+1`: Select all verbs
+`Ctrl` + `1`: Select all verbs
 
-`Ctrl+2`: Select all tenses
+`Ctrl` + `2`: Select all tenses
 
-`Ctrl+0`: Unselect all verbs and tenses
+`Ctrl` + `0`: Unselect all verbs and tenses
 
-`Ctrl+Enter`: Generate new quiz
+`Ctrl` + `⏎ Enter`: Generate new quiz
 
-`Ctrl+Shift+Enter`: Check answers
+`Ctrl` + `⇧ Shift` + `⏎ Enter`: Check answers
 
-`Ctrl+S`: Show solutions
+`Ctrl` + `S`: Show solutions
 
-`Ctrl+I`: Open **Inspecteur**
+`Ctrl` + `I`: Open **Inspecteur**
 
-_Note: `Ctrl` corresponds to `Cmd` on macOS systems_
+_Note: `Ctrl` corresponds to `Command ⌘` on macOS systems_
 
 ## Inspector
 

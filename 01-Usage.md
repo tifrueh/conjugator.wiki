@@ -11,6 +11,10 @@ the header **Types de verbes** you can select which kinds of verbs will be used
 in the quiz and under the header **Temps** you can select the tenses which will
 be used in the quiz.
 
+There is also the header **Paramètres additionels**, under which you can select
+if you want the infinitives to appear in German. This feature can be used to
+train translations in addition to conjugations.
+
 The button **Gérer** generates a new quiz.
 
 The button **Contrôler** checks the correctness of the answers in the quiz and

@@ -9,5 +9,4 @@ _Note: The build instructions are still missing, they'll be added in the near fu
 
 - [Usage](01-Usage)
 - [Building](02-Building)
-- [Contributing](03-Contributing)
 - [Previews](99-Previews)

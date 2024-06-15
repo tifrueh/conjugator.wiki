@@ -1,4 +1,4 @@
-Welcome to the Conjugateur wiki!
+Welcome to the Conjugator wiki!
 
 If you have any questions about the app, how to use it, or how to build it,
 you've come to the right place.

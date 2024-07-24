@@ -25,7 +25,7 @@ best depends on your usecase.
 ### Using a release archive (recommended)
 
 If you want a stable release version, it's probably best if you download the
-archive from your resired release from the [releases
+archive from your desired release from the [releases
 page](https://github.com/tifrueh/conjugator/releases).
 
 ### Building off source control

@@ -57,5 +57,4 @@ course also be used to help out while learning the conjugations.
 
 _Note to proofreaders: If you were to find any misspelt forms via the
 **inspector** or otherwise, please do not hesitate to open an
-[issue](https://github.com/tifrueh/conjugator/issues) to let me know. Please
-also read [Contributing](03-Contributing)._
+[issue](https://github.com/tifrueh/conjugator/issues) to let me know._

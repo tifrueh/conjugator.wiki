@@ -7,9 +7,8 @@ There are two distinct sections in the application's GUI:
 ## Category/tense selection
 
 This panel is used to control the **Quiz** section of the app. Firstly, under
-the header **Categories** you can select which kinds of verbs will be used in
-the quiz and under the header **Tenses** you can select the tenses which will
-be used in the quiz.
+the header **Categories** you can select the kinds of verbs, and under the
+header **Tenses** the tenses which will be used in the quiz.
 
 The button **Next** generates a new quiz.
 

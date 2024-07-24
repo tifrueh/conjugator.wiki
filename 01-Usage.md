@@ -55,6 +55,6 @@ of the database used by the app and therefore find mistakes (of which I'm sure
 there are plenty) faster than by simply using the app. The **inspector** can of
 course also be used to help out while learning the conjugations.
 
-_Note to proofreaders: If you were to find any misspelt forms via the
+*Note to proofreaders: If you were to find any misspelt forms via the
 **inspector** or otherwise, please do not hesitate to open an
-[issue](https://github.com/tifrueh/conjugator/issues) to let me know._
+[issue](https://github.com/tifrueh/conjugator/issues) to let me know.*

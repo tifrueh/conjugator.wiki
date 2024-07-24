@@ -25,6 +25,13 @@ entry and then use the buttons to the bottom left (see [previous
 section](#categorytense-selection)) to check your answers or show the
 solutions.
 
+*Note: There is always exactly one correct solution which Conjugator recognises,
+despite some languages naturally having multiple correct versions of a form.
+This is by design, as it's easier to learn one preferred solution instead of
+multiple ones. If you want to open a discussion on whether a solution should be
+changed, feel free to open an
+[issue](https://github.com/tifrueh/conjugator/issues).*
+
 ## Keyboard shortcuts
 
 | Shortcut                       | Description                   |

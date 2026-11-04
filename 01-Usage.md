@@ -1,10 +1,12 @@
+## Graphical User Interface
+
 There are two distinct sections in the application's GUI:
 
 1. [**Sélection des verbes/temps**](#sélection-des-verbestemps)
 
 2. [**Quiz**](#quiz)
 
-## Sélection des verbes/temps
+### Sélection des verbes/temps
 
 This panel is used to control the **Quiz** section of the app. Firstly, under
 the header **Types de verbes** you can select which kinds of verbs will be used
@@ -22,7 +24,7 @@ marks them in different colours.
 
 The button **Solutions** checks the verbs and also shows the correct solutions.
 
-## Quiz
+### Quiz
 
 This panel displays a total of 15 text entries plus the infinitive, tense and
 personal pronoun. You can now try to put the correct verb form into the text
@@ -55,5 +57,32 @@ of course also be used to help out while learning the conjugations.
 
 _Note to proofreaders: If you were to find any misspelt forms via the
 **Inspecteur** or otherwise, please do not hesitate to open an
-[issue](https://github.com/tifrueh/conjugateur/issues) to let me know. Please
-also read [Contributing](03-Contributing)._
+[issue](https://github.com/tifrueh/conjugateur/issues) to let me know._
+
+## Configuration
+
+### Options
+
+Conjugateur supports a very limited set of configuration options:
+
+| Option                  | Default | Description                                                                                                                                                                                                                       |
+| ---                     | ---     | ---                                                                                                                                                                                                                               |
+| checkForUpdateOnStartup | 1       | Set to `1` to always check for updates on startup, and to `0` to skip the update check. Note that this initial run will, in contrast to manual ones triggered through the menu bar, not show a popup if *no* update is available. |
+| disableUpdateChecker    | 0       | Set to `1` to entirely remove any update-checking functionality from Conjugateur, and to `0` to enable update-checking.                                                                                                           |
+
+### File Format
+
+The configuration mechanism is provided by
+[wxConfigBase](https://docs.wxwidgets.org/latest/classwx_config_base.html) and
+is very bare-bones. It relies on files with simple `option=value` definitions on
+each line on macOS and Linux and on the Register on Windows. The default file
+paths are the following:
+
+| Platform | Path                                                |
+| ---      | ---                                                 |
+| macOS    | `~/Library/Preferences/ch.tifrueh.conjugateur.conf` |
+| Linux    | `~/.config/conjugateur.conf`                        |
+| Windows  | N/A                                                 |
+
+*Note: After you have first opened Conjugateur, the files above should already
+have been created, so you can look at their format there as well.*

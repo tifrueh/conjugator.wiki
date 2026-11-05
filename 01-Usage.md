@@ -59,6 +59,19 @@ _Note to proofreaders: If you were to find any misspelt forms via the
 **Inspecteur** or otherwise, please do not hesitate to open an
 [issue](https://github.com/tifrueh/conjugateur/issues) to let me know._
 
+## Dark Mode on Windows
+
+The graphics framework used by Conjugateur doesn't officially support dark mode
+on Windows, but experimental support can be enabled by setting the
+`wx_msw_dark_mode` environment variable to one of the following values:
+
+| Value | Effect                                                                    |
+| ---   | ---                                                                       |
+| `1`   | Enable unofficial support of dark mode if the system is set to dark mode. |
+| `2`   | Use dark mode unconditionally.                                            |
+
+See also <https://docs.wxwidgets.org/latest/classwx_system_options.html>.
+
 ## Configuration
 
 ### Options

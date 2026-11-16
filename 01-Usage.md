@@ -88,7 +88,7 @@ Conjugateur supports a very limited set of configuration options:
 The configuration mechanism is provided by
 [wxConfigBase](https://docs.wxwidgets.org/latest/classwx_config_base.html) and
 is very bare-bones. It relies on files with simple `option=value` definitions on
-each line on macOS and Linux and on the Register on Windows. The default file
+each line on macOS and Linux and in the Registry on Windows. The default file
 paths are the following:
 
 | Platform | Path                                                |
